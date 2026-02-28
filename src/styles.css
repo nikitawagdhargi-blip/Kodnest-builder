@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #F7F6F3;
+  --text: #111111;
+  --accent: #8B0000;
+  --primary: hsl(245, 58%, 51%);
+  --success: #6B8E23;
+  --warning: #C68600;
+}
+
+body{ @apply bg-prp-bg text-prp-text font-sans; }
+
+.serif-head{ font-family: ui-serif, Georgia, 'Times New Roman', serif; }
+.card{ @apply bg-white border pr-8 pl-8 pt-6 pb-6 rounded-md; }
+.muted{ color: #6b6b6b }
